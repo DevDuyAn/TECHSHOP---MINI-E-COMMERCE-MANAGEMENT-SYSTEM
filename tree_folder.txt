@@ -1,0 +1,63 @@
+.
+└── JS_FinalBoss/
+    ├── client/
+    │   ├── api/
+    │   │   ├── clientApi.js
+    │   │   ├── usersApi.js
+    │   │   ├── ordersApi.js
+    │   │   ├── productsApi.js
+    │   │   ├── categoriesApi.js
+    │   │   └── reviewsApi.js
+    |   |
+    │   ├── data/
+    │   │   ├── categories.js
+    │   │   ├── orders.js
+    │   │   ├── products.js
+    │   │   ├── reviews.js
+    │   │   └── users.js
+    |   |
+    │   ├── services/
+    │   │   ├── categoryServices.js
+    │   │   ├── orderServices.js
+    │   │   ├── productServices.js
+    │   │   ├── reviewServices.js
+    │   │   └── userServices.js
+    |   |
+    │   ├── utils/
+    │   │   ├── format.js
+    │   │   └── validation.js
+    |   |
+    │   ├── index.html
+    │   ├── main_app.js
+    │   ├── render.js
+    │   └── style.css
+    |   
+    ├── server/
+    │   ├── node_modules/
+    │   ├── db.json
+    │   ├── package-lock.json
+    │   └── package.json
+    └── JavaScript Final Boss Requirements.pdf
+
+---
+
+api/
+→ Nói chuyện với server
+
+services/
+→ Xử lý nghiệp vụ + quan hệ dữ liệu
+
+utils/
+→ Công cụ dùng chung
+
+render.js
+→ Biến dữ liệu thành giao diện
+
+main_app.js
+→ Điều phối mọi thứ
+
+data/
+→ Dữ liệu mẫu/quan hệ dữ liệu
+
+server/
+→ JSON Server

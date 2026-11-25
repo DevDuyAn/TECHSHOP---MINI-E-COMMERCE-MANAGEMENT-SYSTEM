@@ -1,0 +1,594 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "An",
+      "email": "an@gmail.com",
+      "role": "customer",
+      "isActive": true,
+      "address": {
+        "city": "Ha Noi",
+        "district": "Thanh Xuan"
+      }
+    },
+    {
+      "id": "2",
+      "name": "Minh",
+      "email": "minh@gmail.com",
+      "role": "customer",
+      "isActive": true,
+      "address": {
+        "city": "Ha Noi",
+        "district": "Cau Giay"
+      }
+    },
+    {
+      "id": "3",
+      "name": "Lan",
+      "email": "lan@gmail.com",
+      "role": "customer",
+      "isActive": false,
+      "address": {
+        "city": "Ha Noi",
+        "district": "Dong Da"
+      }
+    },
+    {
+      "id": "4",
+      "name": "Nam",
+      "email": "nam@gmail.com",
+      "role": "customer",
+      "isActive": true,
+      "address": {
+        "city": "Hai Phong",
+        "district": "Le Chan"
+      }
+    },
+    {
+      "id": "5",
+      "name": "Hoa",
+      "email": "hoa@gmail.com",
+      "role": "customer",
+      "isActive": true,
+      "address": {
+        "city": "Da Nang",
+        "district": "Hai Chau"
+      }
+    },
+    {
+      "id": "6",
+      "name": "Admin",
+      "email": "admin@techshop.com",
+      "role": "admin",
+      "isActive": true,
+      "address": {
+        "city": "Ha Noi",
+        "district": "Hoan Kiem"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Laptop",
+      "description": "Laptop va may tinh xach tay"
+    },
+    {
+      "id": "2",
+      "name": "Accessories",
+      "description": "Phu kien may tinh"
+    },
+    {
+      "id": "3",
+      "name": "Monitor",
+      "description": "Man hinh"
+    },
+    {
+      "id": "4",
+      "name": "Audio",
+      "description": "Thiet bi am thanh"
+    }
+  ],
+  "products": [
+    {
+      "id": "101",
+      "name": "Laptop Pro 15",
+      "categoryId": 1,
+      "price": 25000000,
+      "stock": 5,
+      "description": "Laptop cao cap cho lap trinh va cong viec",
+      "image": "./img/pc_it.jpg",
+      "specifications": {
+        "cpu": "Intel Core i7",
+        "ram": "16GB",
+        "storage": "512GB SSD"
+      }
+    },
+    {
+      "id": "102",
+      "name": "Laptop Air 13",
+      "categoryId": 1,
+      "price": 18000000,
+      "stock": 8,
+      "description": "Laptop nho gon",
+      "image": "./img/pc_it.jpg",
+      "specifications": {
+        "cpu": "Intel Core i5",
+        "ram": "16GB",
+        "storage": "512GB SSD"
+      }
+    },
+    {
+      "id": "103",
+      "name": "Mechanical Keyboard",
+      "categoryId": 2,
+      "price": 1500000,
+      "stock": 20,
+      "description": "Ban phim co",
+      "image": "./img/pc_it.jpg",
+      "specifications": {
+        "switch": "Red",
+        "layout": "TKL"
+      }
+    },
+    {
+      "id": "104",
+      "name": "Wireless Mouse",
+      "categoryId": 2,
+      "price": 700000,
+      "stock": 0,
+      "description": "Chuot khong day",
+      "image": "./img/pc_it.jpg",
+      "specifications": {
+        "dpi": 1600,
+        "connection": "Wireless"
+      }
+    },
+    {
+      "id": "105",
+      "name": "4K Monitor",
+      "categoryId": 3,
+      "price": 9000000,
+      "stock": 4,
+      "description": "Man hinh 4K",
+      "image": "./img/pc_it.jpg",
+      "specifications": {
+        "size": "27 inch",
+        "resolution": "3840x2160"
+      }
+    },
+    {
+      "id": "106",
+      "name": "Full HD Monitor",
+      "categoryId": 3,
+      "price": 4500000,
+      "stock": 7,
+      "description": "Man hinh Full HD",
+      "image": "./img/pc_it.jpg",
+      "specifications": {
+        "size": "24 inch",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "id": "107",
+      "name": "Gaming Headphone",
+      "categoryId": 4,
+      "price": 2200000,
+      "stock": 10,
+      "description": "Tai nghe gaming",
+      "image": "./img/pc_it.jpg",
+      "specifications": {
+        "connection": "USB",
+        "microphone": true
+      }
+    },
+    {
+      "id": "108",
+      "name": "Studio Headphone",
+      "categoryId": 4,
+      "price": 3200000,
+      "stock": 3,
+      "description": "Tai nghe studio",
+      "image": "./img/pc_it.jpg",
+      "specifications": {
+        "connection": "3.5mm",
+        "microphone": false
+      }
+    },
+    {
+      "id": "109",
+      "name": "Webcam Full HD",
+      "categoryId": 2,
+      "price": 1800000,
+      "stock": 6,
+      "description": "Webcam cho hoc online va hop truc tuyen",
+      "image": "./img/pc_it.jpg",
+      "specifications": {
+        "resolution": "1080p",
+        "microphone": true
+      }
+    },
+    {
+      "id": "110",
+      "name": "USB-C Hub",
+      "categoryId": 2,
+      "price": 1200000,
+      "stock": 12,
+      "description": "Bo mo rong cong ket noi",
+      "image": "./img/pc_it.jpg",
+      "specifications": {
+        "ports": 7,
+        "connection": "USB-C"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "id": "5001",
+      "userId": 1,
+      "status": "completed",
+      "createdAt": "2026-09-01",
+      "shipping": {
+        "receiverName": "An",
+        "address": {
+          "city": "Ha Noi",
+          "district": "Thanh Xuan",
+          "detail": "12 Nguyen Trai"
+        }
+      },
+      "items": [
+        {
+          "productId": 101,
+          "quantity": 1,
+          "priceAtPurchase": 25000000
+        },
+        {
+          "productId": 103,
+          "quantity": 2,
+          "priceAtPurchase": 1500000
+        }
+      ]
+    },
+    {
+      "id": "5002",
+      "userId": 2,
+      "status": "completed",
+      "createdAt": "2026-09-03",
+      "shipping": {
+        "receiverName": "Minh",
+        "address": {
+          "city": "Ha Noi",
+          "district": "Cau Giay",
+          "detail": "25 Tran Thai Tong"
+        }
+      },
+      "items": [
+        {
+          "productId": 105,
+          "quantity": 1,
+          "priceAtPurchase": 9000000
+        },
+        {
+          "productId": 107,
+          "quantity": 2,
+          "priceAtPurchase": 2200000
+        }
+      ]
+    },
+    {
+      "id": "5003",
+      "userId": 1,
+      "status": "pending",
+      "createdAt": "2026-09-05",
+      "shipping": {
+        "receiverName": "An",
+        "address": {
+          "city": "Ha Noi",
+          "district": "Thanh Xuan",
+          "detail": "12 Nguyen Trai"
+        }
+      },
+      "items": [
+        {
+          "productId": 109,
+          "quantity": 1,
+          "priceAtPurchase": 1800000
+        },
+        {
+          "productId": 110,
+          "quantity": 2,
+          "priceAtPurchase": 1200000
+        }
+      ]
+    },
+    {
+      "id": "5004",
+      "userId": 3,
+      "status": "cancelled",
+      "createdAt": "2026-09-06",
+      "shipping": {
+        "receiverName": "Lan",
+        "address": {
+          "city": "Ha Noi",
+          "district": "Dong Da",
+          "detail": "8 Chua Lang"
+        }
+      },
+      "items": [
+        {
+          "productId": 104,
+          "quantity": 1,
+          "priceAtPurchase": 700000
+        }
+      ]
+    },
+    {
+      "id": "5005",
+      "userId": 4,
+      "status": "completed",
+      "createdAt": "2026-09-08",
+      "shipping": {
+        "receiverName": "Nam",
+        "address": {
+          "city": "Hai Phong",
+          "district": "Le Chan",
+          "detail": "18 Le Loi"
+        }
+      },
+      "items": [
+        {
+          "productId": 102,
+          "quantity": 1,
+          "priceAtPurchase": 18000000
+        },
+        {
+          "productId": 106,
+          "quantity": 1,
+          "priceAtPurchase": 4500000
+        }
+      ]
+    },
+    {
+      "id": "5006",
+      "userId": 5,
+      "status": "completed",
+      "createdAt": "2026-09-09",
+      "shipping": {
+        "receiverName": "Hoa",
+        "address": {
+          "city": "Da Nang",
+          "district": "Hai Chau",
+          "detail": "30 Bach Dang"
+        }
+      },
+      "items": [
+        {
+          "productId": 108,
+          "quantity": 1,
+          "priceAtPurchase": 3200000
+        },
+        {
+          "productId": 103,
+          "quantity": 1,
+          "priceAtPurchase": 1500000
+        },
+        {
+          "productId": 109,
+          "quantity": 1,
+          "priceAtPurchase": 1800000
+        }
+      ]
+    },
+    {
+      "id": "5007",
+      "userId": 2,
+      "status": "pending",
+      "createdAt": "2026-09-10",
+      "shipping": {
+        "receiverName": "Minh",
+        "address": {
+          "city": "Ha Noi",
+          "district": "Cau Giay",
+          "detail": "25 Tran Thai Tong"
+        }
+      },
+      "items": [
+        {
+          "productId": 110,
+          "quantity": 1,
+          "priceAtPurchase": 1200000
+        },
+        {
+          "productId": 107,
+          "quantity": 1,
+          "priceAtPurchase": 2200000
+        }
+      ]
+    },
+    {
+      "id": "5008",
+      "userId": 1,
+      "status": "completed",
+      "createdAt": "2026-09-11",
+      "shipping": {
+        "receiverName": "An",
+        "address": {
+          "city": "Ha Noi",
+          "district": "Thanh Xuan",
+          "detail": "12 Nguyen Trai"
+        }
+      },
+      "items": [
+        {
+          "productId": 105,
+          "quantity": 1,
+          "priceAtPurchase": 9000000
+        },
+        {
+          "productId": 108,
+          "quantity": 1,
+          "priceAtPurchase": 3200000
+        }
+      ]
+    },
+    {
+      "userId": 1,
+      "status": "pending",
+      "createdAt": "2026-09-24T11:32:31.418Z",
+      "totalAmount": 110000000,
+      "items": [
+        {
+          "productId": "101",
+          "name": "Laptop Pro 15",
+          "quantity": 2,
+          "priceAtPurchase": 25000000,
+          "stockAtPurchase": 5,
+          "stockStatusAtPurchase": "Còn hàng"
+        },
+        {
+          "productId": "102",
+          "name": "Laptop Air 13",
+          "quantity": 3,
+          "priceAtPurchase": 18000000,
+          "stockAtPurchase": 8,
+          "stockStatusAtPurchase": "Còn hàng"
+        },
+        {
+          "productId": "103",
+          "name": "Mechanical Keyboard",
+          "quantity": 4,
+          "priceAtPurchase": 1500000,
+          "stockAtPurchase": 20,
+          "stockStatusAtPurchase": "Còn hàng"
+        }
+      ],
+      "id": "e79yoLUpaRk"
+    },
+    {
+      "userId": 1,
+      "status": "pending",
+      "createdAt": "2026-09-24T11:45:32.650Z",
+      "totalAmount": 22000000,
+      "items": [
+        {
+          "productId": "107",
+          "name": "Gaming Headphone",
+          "quantity": 10,
+          "priceAtPurchase": 2200000,
+          "stockAtPurchase": 10,
+          "stockStatusAtPurchase": "Còn hàng"
+        }
+      ],
+      "id": "w6VAn30nzso"
+    },
+    {
+      "userId": 1,
+      "status": "pending",
+      "createdAt": "2026-10-18T13:10:12.256Z",
+      "totalAmount": 73500000,
+      "items": [
+        {
+          "productId": "102",
+          "name": "Laptop Air 13",
+          "quantity": 4,
+          "priceAtPurchase": 18000000,
+          "stockAtPurchase": 8,
+          "stockStatusAtPurchase": "Còn hàng"
+        },
+        {
+          "productId": "103",
+          "name": "Mechanical Keyboard",
+          "quantity": 1,
+          "priceAtPurchase": 1500000,
+          "stockAtPurchase": 20,
+          "stockStatusAtPurchase": "Còn hàng"
+        }
+      ],
+      "id": "c-xMtPDcw8o"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "9001",
+      "userId": 1,
+      "productId": 101,
+      "rating": 5,
+      "comment": "Laptop rat manh, phu hop lap trinh"
+    },
+    {
+      "id": "9002",
+      "userId": 2,
+      "productId": 105,
+      "rating": 4,
+      "comment": "Man hinh dep"
+    },
+    {
+      "id": "9003",
+      "userId": 1,
+      "productId": 103,
+      "rating": 3,
+      "comment": "Ban phim on"
+    },
+    {
+      "id": "9004",
+      "userId": 4,
+      "productId": 102,
+      "rating": 5,
+      "comment": "May nhanh va nhe"
+    },
+    {
+      "id": "9005",
+      "userId": 5,
+      "productId": 108,
+      "rating": 4,
+      "comment": "Am thanh tot"
+    },
+    {
+      "id": "9006",
+      "userId": 5,
+      "productId": 109,
+      "rating": 5,
+      "comment": "Webcam ro"
+    },
+    {
+      "id": "9007",
+      "userId": 2,
+      "productId": 107,
+      "rating": 3,
+      "comment": "Am thanh kha"
+    },
+    {
+      "id": "9008",
+      "userId": 3,
+      "productId": 104,
+      "rating": 2,
+      "comment": "San pham het hang khi toi muon mua"
+    },
+    {
+      "userId": 1,
+      "productId": 110,
+      "rating": 5,
+      "comment": "Tuyệt vời",
+      "createdAt": "2026-10-01T02:42:12.018Z",
+      "id": "tyATchW2Vyg"
+    },
+    {
+      "userId": 1,
+      "productId": 108,
+      "rating": 4,
+      "comment": "Dùng ổn",
+      "createdAt": "2026-10-01T02:55:52.281Z",
+      "id": "PBZhIi3s7R8"
+    },
+    {
+      "userId": 1,
+      "productId": 103,
+      "rating": 5,
+      "comment": "bịp",
+      "createdAt": "2026-10-18T13:08:48.206Z",
+      "id": "6C3hm-ygQzk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

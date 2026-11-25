@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JS Final Boss - TechShop</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <img src="./img/nda.jpg" alt="ATS" class="logo_img">
+            </div>
+
+            <div class="title_header">
+                <h1>NDA TechShop - ATS</h1>
+            </div>
+
+            <div>
+                <button id="add_product">Thêm sản phẩm</button>
+            </div>
+        </div>
+
+        <!-- Form thêm / sửa sản phẩm -->
+        <section id="product_form_section" hidden>
+            <h2 id="product_form_title">Thêm sản phẩm</h2>
+
+            <form id="product_form">
+                <input name="product_name" type="text" placeholder="Tên sản phẩm" required>
+
+                <select name="category_id" required>
+                    <option value="">Chọn category</option>
+                    <option value="1">Laptop</option>
+                    <option value="2">Accessories</option>
+                    <option value="3">Monitor</option>
+                    <option value="4">Audio</option>
+                </select>
+
+                <input name="price" type="number" min="0" placeholder="Giá" required>
+                <input name="stock" type="number" min="0" placeholder="Tồn kho" required>
+                <input name="image" type="text" placeholder="Tên hoặc URL ảnh" required>
+                <textarea name="description" placeholder="Mô tả" required></textarea>
+                <textarea name="specifications" placeholder='Thông số kỹ thuật, ví dụ: {"cpu":"Intel Core i7","ram":"16GB"}' required></textarea>
+
+                <button id="save_product" type="submit">Thêm sản phẩm</button>
+                <button id="cancel_product_form" type="button">Hủy</button>
+            </form>
+        </section>
+
+        <!-- ==================================================
+             KHU VỰC ĐIỀU KHIỂN PRODUCT
+             ================================================== -->
+        <div class="navbar">
+
+            <!-- Hiển thị tất cả Product -->
+            <button id="all_products">
+                Tất cả sản phẩm
+            </button>
+
+
+            <!-- ================= FILTER ================= -->
+
+            <div id="filter_product">
+
+                <button id="filter_button">
+                    Lọc
+                </button>
+
+                <div id="filter_menu">
+
+                    <!-- Lọc theo Category -->
+                    <div class="filter_group">
+
+                        <h3>Category</h3>
+
+                        <button
+                            data-filter="category"
+                            data-value="1">
+                            Laptop
+                        </button>
+
+                        <button
+                            data-filter="category"
+                            data-value="2">
+                            Accessories
+                        </button>
+
+                        <button
+                            data-filter="category"
+                            data-value="3">
+                            Monitor
+                        </button>
+
+                        <button
+                            data-filter="category"
+                            data-value="4">
+                            Audio
+                        </button>
+
+                    </div>
+
+
+                    <!-- Lọc theo trạng thái tồn kho -->
+                    <div class="filter_group">
+
+                        <h3>Trạng thái</h3>
+
+                        <button
+                            data-filter="stock"
+                            data-value="in-stock">
+                            Còn hàng
+                        </button>
+
+                        <button
+                            data-filter="stock"
+                            data-value="out-of-stock">
+                            Hết hàng
+                        </button>
+
+                    </div>
+
+
+                    <!-- Lọc theo khoảng giá -->
+                    <div class="filter_group">
+
+                        <h3>Khoảng giá</h3>
+
+                        <input
+                            id="min_price"
+                            type="number"
+                            placeholder="Giá từ">
+
+                        <input
+                            id="max_price"
+                            type="number"
+                            placeholder="Giá đến">
+
+                        <button id="apply_price_filter">
+                            Áp dụng
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= SORT ================= -->
+
+            <div id="sort_product">
+
+                <button id="sort_button">
+                    Sắp xếp
+                </button>
+
+                <div id="sort_menu">
+
+                    <button data-sort="price-asc">
+                        Giá tăng dần
+                    </button>
+
+                    <button data-sort="price-desc">
+                        Giá giảm dần
+                    </button>
+
+                    <button data-sort="name-asc">
+                        Tên A-Z
+                    </button>
+
+                    <button data-sort="name-desc">
+                        Tên Z-A
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= SEARCH ================= -->
+
+            <div id="search_product">
+
+                <input
+                    id="search_input"
+                    type="text"
+                    placeholder="Tìm kiếm sản phẩm...">
+
+                <button id="search_button">
+                    Tìm kiếm
+                </button>
+
+            </div>
+
+            <button id="orders_button" type="button" aria-label="Xem giỏ hàng và đơn hàng">🛒 Orders</button>
+
+        </div>
+
+
+        <!-- ==================================================
+             KHU VỰC HIỂN THỊ PRODUCT
+             ================================================== -->
+
+        <!-- Khung products & cart -->
+        <div id="shopping_view" class="shopping_view">
+            <section class="info_product" aria-label="Danh sách sản phẩm">
+                <div id="list_products"></div>
+                <div id="empty_products"></div>
+            </section>
+            <aside id="cart_product" aria-label="Giỏ hàng"></aside>
+        </div>
+
+        <!-- Khung orders -->
+        <section id="orders_view" hidden aria-label="Đơn hàng">
+            <!-- Render order list -->
+        </section>
+
+        <dialog id="review_modal" class="review_modal" aria-labelledby="review_product_title">
+            <div id="review_modal_content"></div>
+        </dialog>
+
+    </div>
+
+
+    <script type="module" src="./main_app.js"></script>
+
+</body>
+
+</html>
